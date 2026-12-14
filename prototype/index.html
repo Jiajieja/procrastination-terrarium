@@ -1,0 +1,36 @@
+﻿<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>拖延生态缸 · Phase 4 视觉原型</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="art/plants.js"></script>
+<script defer src="preview.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">跳到主要内容</a>
+<header class="mast">
+  <div class="wrap mast-inner">
+    <a class="brand" href="#terrarium" aria-label="拖延生态缸首页">
+      <svg viewBox="0 0 42 42" aria-hidden="true"><rect x="1" y="1" width="40" height="40" rx="13" fill="#e4ebd8"/><path d="M9 27.5h24M13 27V18a8 8 0 0 1 16 0v9M21 27v-8m0 3c-4 0-6-2-6-5 4 0 6 2 6 5Zm0-2c4 0 6-2 6-5-4 0-6 2-6 5Z" stroke="#496745" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+      <span>拖延生态缸</span>
+    </a>
+    <nav id="main-nav" aria-label="产品导航">
+      <a href="#terrarium">生态缸</a><a href="#journal">植物图鉴</a><a href="#report">拖延成本报告</a>
+    </nav>
+    <span class="prototype-label">Phase 4 · 视觉原型</span>
+  </div>
+</header>
+<div class="wrap review-bar">
+  <div><strong>静态视觉评审</strong><span class="review-note"> · 界面使用示例数据</span></div>
+  <div class="picker"><label for="views">预览场景</label><select id="views"></select></div>
+</div>
+<p class="wrap small">
+  此页仅切换预设场景。任务输入和反馈不会保存，模拟日期也不会推进。
+  <a href="http://127.0.0.1:5173/#terrarium">打开正式应用</a>（先在 app 目录启动开发服务）。
+</p>
+<main class="wrap" id="content" tabindex="-1"></main>
+<script type="application/json" id="preview-boundary">{"scope":"static-visual-review"}</script>
+</body>
+</html>

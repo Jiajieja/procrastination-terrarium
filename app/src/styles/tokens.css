@@ -1,0 +1,23 @@
+﻿@charset "UTF-8";
+:root {
+  --paper: #f5f3ea;
+  --surface: #fffdf5;
+  --sage: #e4ebdd;
+  --ink: #304b3b;
+  --muted: #4c6350;
+  --primary: #416342;
+  --primary-hover: #355438;
+  --line: #ced5bf;
+  --edge: #818f76;
+  --focus: #305637;
+  --amber: #f1e5ce;
+  --amber-ink: #67492f;
+  --rose: #f4e5e8;
+  --rose-ink: #714654;
+  --sans:
+    "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", system-ui, sans-serif;
+  --serif: "Noto Serif CJK SC", "Songti SC", "SimSun", serif;
+  --space: 8px;
+  --ease: cubic-bezier(0.22, 0.8, 0.29, 1);
+  --radius: 16px;
+}
